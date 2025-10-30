@@ -266,5 +266,15 @@
         "icon_url": "",
         "project_url": "https://suipad.xyz/",
         "source": "native"
+    },
+    {
+        "name": "Suiprize",
+        "description": "Win big on Sui with the first Telegram raffle bot of its kind on the Sui chain. SUIPRIZE runs fair, verifiable on-chain jackpot draws right inside chat. Use SUI to buy tickets, use our token for generational wealth. Good luck!"
+        "symbol": "SUIPRIZE",
+        "coin_type": "0xdb88cf2fd462daf3c3203b60bcbbd57eee7877b9c60269fd56557d9eb428bc95::suiprize::SUIPRIZE",
+        "decimals": 6,
+        "icon_url": "https://ipfs.io/ipfs/QmWLo8TEFwm7C9geGJhkTYjhxBFNu8aM8z1obqbohaLRCE",
+        "project_url": "https://suiprize.app",
+        "source": "native",
     }
 ]
